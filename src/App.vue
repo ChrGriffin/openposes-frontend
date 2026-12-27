@@ -75,7 +75,7 @@ export default {
 </template>
 
 <style lang="scss">
-  @import "reset-css";
+  @use "reset-css";
   @import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300;500&display=swap");
   @import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css");
 

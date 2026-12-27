@@ -12,6 +12,8 @@ See [Vite Configuration Reference](https://vitejs.dev/config/).
 
 ## Project Setup
 
+Requires Node 26 or newer (`nvm use` picks it up from `.nvmrc`).
+
 ```sh
 npm install
 ```
