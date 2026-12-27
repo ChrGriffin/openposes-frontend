@@ -41,3 +41,16 @@ npm run test:unit
 ```sh
 npm run lint
 ```
+
+## Deploying to Cloudflare Pages
+
+In the Cloudflare dashboard, create a Pages project connected to this repository with these settings:
+
+| Setting                | Value           |
+| ---------------------- | --------------- |
+| Production branch      | `master`        |
+| Framework preset       | Vue             |
+| Build command          | `npm run build` |
+| Build output directory | `dist`          |
+
+No environment variables are needed: Pages reads the Node version from `.nvmrc`. It also serves `index.html` for unknown paths, so don't add a top-level `404.html`, which would turn that off.
